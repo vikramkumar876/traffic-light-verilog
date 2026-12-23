@@ -46,4 +46,4 @@ Behavioral simulation performed using Vivado Simulator.
 - Enhanced display functionality.
 
 ## Author
-Vikram Katoch
+Vikram Kumar
