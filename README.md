@@ -38,6 +38,8 @@ The Vivado elaborated view shows the RTL structure of the traffic light controll
 ## Simulation
 Behavioral simulation performed using Vivado Simulator.
 
+![Traffic light controller simulation waveform](simulation-waveform.png)
+
 ## Future Improvements
 - Pedestrian crossing support.
 - Configurable timing.
