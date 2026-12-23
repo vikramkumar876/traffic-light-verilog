@@ -1,2 +1,41 @@
-# traffic-light-verilog
-FPGA-based traffic light controller using Verilog HDL with seven-segment display and flashing functionality.
+# FPGA-Based Traffic Light Controller
+
+## Project Overview
+A Verilog HDL-based traffic light controller designed for FPGA implementation using the Digilent Arty S7-50 (Xilinx Spartan-7).
+
+## Features
+- FSM-based traffic light controller.
+- Red, Green and Yellow light sequencing.
+- Configurable timing using clock counters.
+- Four-digit seven-segment display interface.
+- Flashing display during the Yellow state.
+- Asynchronous reset.
+
+## Hardware Platform
+- FPGA Board: Digilent Arty S7-50
+- FPGA Family: Xilinx Spartan-7
+- Clock: 12 MHz
+
+## Tools Used
+- Xilinx Vivado 2022.2
+- Verilog HDL
+- Behavioral Simulation
+
+## Repository Structure
+| File | Description |
+|---|---|
+| traffic_light_project.v | Main RTL design |
+| traffic_light_project_tb.v | Testbench |
+| traffic.xdc | FPGA pin constraints |
+| simulation-waveform.png | Simulation screenshot |
+
+## Simulation
+Behavioral simulation performed using Vivado Simulator.
+
+## Future Improvements
+- Pedestrian crossing support.
+- Configurable timing.
+- Enhanced display functionality.
+
+## Author
+Vikram Katoch
