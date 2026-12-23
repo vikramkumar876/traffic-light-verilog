@@ -28,6 +28,12 @@ A Verilog HDL-based traffic light controller designed for FPGA implementation us
 | traffic_light_project_tb.v | Testbench |
 | traffic.xdc | FPGA pin constraints |
 | simulation-waveform.png | Simulation screenshot |
+| elaborated_design.png | Vivado elaborated RTL design |
+
+## Elaborated Design
+The Vivado elaborated view shows the RTL structure of the traffic light controller.
+
+![Traffic light controller elaborated design in Vivado](elaborated_design.png)
 
 ## Simulation
 Behavioral simulation performed using Vivado Simulator.
